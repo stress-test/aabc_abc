@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">PianoBot</string>
+    <string name="svc_desc">Cho phép PianoBot tự chạm vào phím đàn trên màn hình.</string>
+</resources>
